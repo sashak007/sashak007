@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I'm Natasha 👋
 
 <!--
 **sashak007/sashak007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### 💫 About Me
+
+I'm a Full Stack Engineer with 10 years of experience. I like to code but I also like to touch grass. 
+
+- 🔭 I’m currently working on scaling messaging systems across the stack, from TypeScript/React tooling to Go-based delivery pipelines and Terraform-managed infrastructure.  
+- 🌱 I’m currently learning Kubernetes and a little ML.
+- 📚 What I’m currently [reading](https://fable.co/fabler/natasha-281335233668?tab=stats&period_type=year).  
+- 💬 Ask me about my cats!
